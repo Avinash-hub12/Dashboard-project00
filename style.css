@@ -31,6 +31,11 @@ main {
     height: 75%;
     border-radius: 50%;   
 }
+.profile p {
+    font-size: 20px;
+    color: white;
+    font-weight: 250;
+}
 
 .right {
     background-color: aquamarine;
