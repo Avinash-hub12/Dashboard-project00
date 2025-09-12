@@ -2,6 +2,10 @@
     font-family: 'sedanSc';
     src: url('SedanSC-Regular.ttf');
 }
+body {
+    
+    font-family: 'sedanSc', sans-serif;
+}
 main {
     display: grid;
     grid-template-columns: 1fr 5fr;
@@ -50,7 +54,7 @@ main {
     margin-left: 20px;
     color: #fff;
     font-size: 18px;
-    font-weight: bold;
+    font-weight: 700px;
     text-decoration: none;
     
 }
@@ -63,5 +67,23 @@ main {
 }
 
 .right {
-    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;  
+}
+header {
+    display: flex;
+    justify-content: space-between;    
+}
+header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    margin-left: 50px;
+    margin-top: 20px;   
+}
+header input {
+    margin-top: 10%;
+    width: 200px;
+    height: 30px;   
+    border-radius: 10px;
 }
