@@ -99,7 +99,7 @@ header input:focus {
 
 }
 #board {
-    width: 85%;
+    width: 70%;
     border-radius: 25px;
     background-color: white;
     margin-left: 85px;
@@ -108,7 +108,7 @@ header input:focus {
 }
 #board img {
     width: 100%;
-    height: 85%;
+    height: 75%;
     object-fit: cover;
     background-color: white;
     border-radius: 25px;
@@ -136,69 +136,108 @@ header input:focus {
   font-size: 1.2rem;
   word-break: break-all;
 }
-.card1 { background-color: lightgreen; }
-.card2 { background-color: lightblue; }
-.card3 { background-color: lightcoral; }
-.card4{ background-color: lightgoldenrodyellow;
+.card1 { background-color: #ddefe0; }
+.card2 { background-color: #f4ecdd; }
+.card3 { background-color: #efdada; }
+.card4{ background-color: #dee0ef;
  }
-
-
-.card > i {
-    margin-left: 150px;
-    margin-top: 20px;
-}
-.card .head {
-    margin-left: 10px;
-    font-size: 18px;
-    margin: 0px;
-}
-.card .data {
-    margin-top: 4px;
-    font-size: 16px;
-    margin-left: 10px;
+ .card:hover {
+background: radial-gradient(
+circle,
+rgba(238, 174, 202, 1) 0%,
+rgba(148, 187, 233, 1) 100%
+);
 }
 
 .card > i {
     margin-left: 150px;
     margin-top: 20px;
 }
+
 .card .head {
     margin-left: 10px;
     font-size: 18px;
     margin: 0px;
 }
+
 .card .data {
     margin-top: 4px;
     font-size: 16px;
     margin-left: 10px;
 }
 
-.card > i {
-    margin-left: 150px;
-    margin-top: 20px;
-}
 .card .head {
     margin-left: 10px;
     font-size: 18px;
     margin: 0px;
 }
+
 .card .data {
     margin-top: 4px;
     font-size: 16px;
     margin-left: 10px;
 }
 
-.card > i {
-    margin-left: 150px;
-    margin-top: 20px;
-}
 .card .head {
     margin-left: 10px;
     font-size: 18px;
     margin: 0px;
 }
+
 .card .data {
     margin-top: 4px;
     font-size: 16px;
     margin-left: 10px;
+}
+
+
+.card .head {
+    margin-left: 10px;
+    font-size: 18px;
+    margin: 0px;
+}
+
+.card .data {
+    margin-top: 4px;
+    font-size: 16px;
+    margin-left: 10px;
+}
+#user {
+    margin-top: 50px;
+    margin-left: 70px;
+}
+h2 {
+    text-align: center;
+    text-decoration: underline;
+}
+h2 {
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+h2:hover {
+  transform: scale(1.1); /* 1.1 मतलब 10% बड़ा */
+}
+
+table {
+    width: 95%;
+    border: 1px solid white;
+    border-collapse: collapse;
+    border-radius: 20px;
+    overflow: hidden;
+}
+table th {
+  background-color: #a39696;
+  font-weight: 600;       
+}
+th,td {
+    padding: 15px 100px;
+    text-align: left;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+table tbody tr:hover {
+    background-color: #eaeaea;
 }
