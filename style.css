@@ -241,3 +241,16 @@ table tbody tr:nth-child(even) {
 table tbody tr:hover {
     background-color: #eaeaea;
 }
+
+.schedule-head { 
+    
+    display: flex;
+    justify-content: space-between;
+    padding-right: 30px;
+    color: black;
+    margin: 15px 10px;
+    margin-left: 30px;   
+}
+.schedule-head,p {
+    font-size: 15px;
+}
