@@ -118,6 +118,7 @@ header input:focus {
     text-align: center;
     text-decoration: underline;
 }
+/* data section*/
 .card-con {
     display: flex;
     flex-wrap: nowrap;
@@ -141,12 +142,12 @@ header input:focus {
 .card3 { background-color: #efdada; }
 .card4{ background-color: #dee0ef;
  }
+ 
  .card:hover {
 background: radial-gradient(
 circle,
 rgba(238, 174, 202, 1) 0%,
-rgba(148, 187, 233, 1) 100%
-);
+rgba(148, 187, 233, 1) 100%);
 }
 
 .card > i {
@@ -218,13 +219,15 @@ h2 {
 h2:hover {
   transform: scale(1.1); /* 1.1 मतलब 10% बड़ा */
 }
+/** table section**/
 
 table {
-    width: 95%;
+    width: 90%;
     border: 1px solid white;
     border-collapse: collapse;
-    border-radius: 20px;
+    border-radius: 25px;
     overflow: hidden;
+    margin-left: 95px;
 }
 table th {
   background-color: #a39696;
@@ -241,6 +244,17 @@ table tbody tr:nth-child(even) {
 table tbody tr:hover {
     background-color: #eaeaea;
 }
+/** schedule section **/
+
+#schedule {
+    background-color: white;
+    border-radius: 30px;
+    margin-top: 80px;
+    height: 450px;
+    overflow: scroll;
+    max-height: 400px;
+    margin-left: 70px;
+}
 
 .schedule-head { 
     
@@ -249,8 +263,101 @@ table tbody tr:hover {
     padding-right: 30px;
     color: black;
     margin: 15px 10px;
-    margin-left: 30px;   
+    margin-left: 40px;   
+    font-size: 20px;
+    margin-top: 0;
+    padding-top: 0;
+
 }
-.schedule-head,p {
-    font-size: 15px;
+h3{
+    font-weight: bold;
+    font-size: 30px;
+}
+.meets {
+    margin-top: 0;
+    margin-left: 20px;
+    margin-top: 1px;
+}
+.head {
+    font-size: 20px;
+    font-weight: 600;
+}
+.details {
+    font-size: 16px;
+    font-weight: 500;
+    color: #999999;
+}
+
+#Schedule{
+    width: 65%;
+    border-radius: 25px;
+    background-color: white;
+    margin-left: 80px;
+    padding: 30px; 
+       
+}
+
+.schedule-details div:nth-child(odd) {
+ margin-left: 20px;
+ margin-bottom: 10px;
+ border-left: 3px solid #9bdd7c;
+}
+.schedule-details div:nth-child(even) {
+ margin-left: 20px;
+ margin-bottom: 10px;
+ border-left: 3px solid #6972c3;
+}
+
+/*contact detail*/
+
+.contact {
+    background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            width: 400px;
+}
+h4 {
+    text-align: center;
+    color: #333;
+}
+.form-group {
+    margin-bottom: 15px;
+ }
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+.form-group input,
+.form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            box-sizing: border-box; /* Ensures padding is included in the width */
+}
+
+.form-group textarea {
+    resize: vertical; /* Allows the user to resize vertically */
+    min-height: 100px;
+}
+
+.form-group button {
+    width: 100%;
+    padding: 12px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-group button:hover {
+    background-color: #0056b3;
 }
